@@ -1,0 +1,35 @@
+body {
+  background-color: #f1a254;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+  background-size: cover;
+  color: white;
+  text-shadow: 1px 1px 4px #000;
+}
+
+.special-offer {
+  font-size: 1.2rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #222;
+  color: #fff;
+}
+
+.pastel-brown-btn {
+  background-color: #C4A484; /* pastel brown */
+  color: white;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.pastel-brown-btn:hover {
+  background-color: #b99774; /* slightly darker on hover */
+  color: #fff8f0; /* softer white text */
+}

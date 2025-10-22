@@ -1,0 +1,33 @@
+/* Pastel brown coffee-inspired header */
+.coffee-navbar {
+  background-color: #a67b5b !important; /* warm brown tone */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Brand (site name) */
+.brand-text {
+  color: #fff8f0 !important;
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+/* Navigation links */
+.nav-link-custom {
+  color: #f8ede3 !important;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link-custom:hover {
+  color: #fffaf0 !important;
+  transform: scale(1.05);
+}
+
+/* Active link style */
+.nav-link-custom.active {
+  color: #f2d2b6 !important; /* lighter coffee color */
+  border-bottom: 2px solid #f2d2b6;
+}
